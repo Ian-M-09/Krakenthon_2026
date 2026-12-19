@@ -1,15 +1,15 @@
-# Krakethon — Scouting verificado de League of Legends
+# RankedPass — Scouting verificado de League of Legends
 
 **Identidad competitiva verificada para jugadores de LoL de LATAM.** Stats que salen de la API de Riot y nadie puede editar, más lo que los equipos necesitan para reclutar: roles, idiomas, horarios y contacto.
 
-> KRANKETHON 2026 (Salta Gaming + IDEA) · Track 2: Economía Digital, UGC y Comunidad
+> Proyecto ganador de Krakethon 2026 (Salta Gaming + IDEA) · Track 2: Economía Digital, UGC y Comunidad
 
 <!-- TODO: captura principal o GIF corto del flujo (docs/capturas/flujo.gif) -->
 
 ## El problema
 Los equipos amateur y semi-pro reclutan por Discord con capturas de op.gg que se pueden editar, sin saber si el jugador habla su idioma o si juega en su horario. Del otro lado, los jugadores buenos no tienen dónde mostrarse con datos que se puedan creer.
 
-**Krakethon** une las dos cosas. El perfil del jugador tiene sus stats **verificadas** (vincula su cuenta y prueba que es suya) y sus datos **declarados**. Los equipos lo encuentran con filtros o escribiendo en lenguaje natural, y ven un porcentaje de compatibilidad explicado criterio por criterio.
+**RankedPass** une las dos cosas. El perfil del jugador tiene sus stats **verificadas** (vincula su cuenta y prueba que es suya) y sus datos **declarados**. Los equipos lo encuentran con filtros o escribiendo en lenguaje natural, y ven un porcentaje de compatibilidad explicado criterio por criterio.
 
 ## Demo
 - **Deploy:** TODO: https://krakenthon2026.vercel.app/
@@ -114,4 +114,4 @@ Registro completo: [`docs/decisiones.md`](docs/decisiones.md)
 | Pablito Jose Fernando Rios | Product Owner / Business Lead: preparó el pitch y la presentación para el jurado. No participó en el desarrollo del código. |
 
 ---
-Krakethon no está respaldado por Riot Games y no refleja las opiniones de Riot Games ni de nadie oficialmente involucrado en la producción o gestión de las propiedades de Riot Games. Riot Games y todas las propiedades asociadas son marcas comerciales o marcas registradas de Riot Games, Inc.
+RankedPass no está respaldado por Riot Games y no refleja las opiniones de Riot Games ni de nadie oficialmente involucrado en la producción o gestión de las propiedades de Riot Games. Riot Games y todas las propiedades asociadas son marcas comerciales o marcas registradas de Riot Games, Inc.

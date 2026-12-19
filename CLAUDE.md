@@ -1,7 +1,7 @@
 # CLAUDE.md — Contexto para Claude Code
 
 ## Proyecto
-Plataforma web de **identidad competitiva verificada + scouting de jugadores** para equipos amateur y semi-pro de esports (foco LATAM). Se arranca solo con **League of Legends** (Riot API). Proyecto para la **KRANKETHON 2026 (Salta Gaming + IDEA), Track 2: Economía Digital, UGC y Comunidad**.
+Plataforma web de **identidad competitiva verificada + scouting de jugadores** para equipos amateur y semi-pro de esports (foco LATAM). Se arranca solo con **League of Legends** (Riot API). RankedPass fue el proyecto ganador de **Krakethon 2026 (Salta Gaming + IDEA), Track 2: Economía Digital, UGC y Comunidad**.
 
 - Programador único: **Ian** (estudiante de ingeniería en informática). Entiende el código cuando lo lee, pero Claude escribe la mayor parte, e Ian lo integra, lo prueba y lo commitea.
 - **Entrega: lunes 9/11/2026** → link al repo + versión desplegada en Vercel + documento de pitch y roadmap.

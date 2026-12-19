@@ -7,7 +7,7 @@
 - Header: `X-Riot-Token: <RIOT_API_KEY>`. **Solo en el servidor.**
 - Los límites **no están escritos en el código**: el cliente los lee de los headers de cada respuesta (ver "Cliente"). Si Riot sube los límites de la clave, la app los usa sola.
 - ⚠️ El `puuid` está encriptado **por aplicación**: al cambiar de clave cambian los `puuid` de todas las cuentas. Por eso existe `scripts/migrar-puuids.mjs` (re-resuelve cada cuenta por Riot ID).
-- Respetar las políticas: https://developer.riotgames.com/policies/general (no vender datos, mostrar el disclaimer de Riot en el footer, etc.). Texto para el footer: *"[Nombre] no está respaldado por Riot Games y no refleja las opiniones de Riot Games ni de nadie oficialmente involucrado en la producción o gestión de las propiedades de Riot Games. Riot Games y todas las propiedades asociadas son marcas comerciales o marcas registradas de Riot Games, Inc."*
+- Respetar las políticas: https://developer.riotgames.com/policies/general (no vender datos, mostrar el disclaimer de Riot en el footer, etc.). Texto para el footer: *"RankedPass no está respaldado por Riot Games y no refleja las opiniones de Riot Games ni de nadie oficialmente involucrado en la producción o gestión de las propiedades de Riot Games. Riot Games y todas las propiedades asociadas son marcas comerciales o marcas registradas de Riot Games, Inc."*
 
 ## Routing
 | Región (UI) | Plataforma (`plataforma`) | Routing regional |

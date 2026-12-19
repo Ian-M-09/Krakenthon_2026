@@ -21,7 +21,7 @@ if (!url || !serviceKey) {
 const db = createClient(url, serviceKey, { auth: { persistSession: false } });
 
 const DEMO = { email: "demo-equipos@krakethon.app", nombre_usuario: "demo_equipos" };
-const AVISO = "Equipo de ejemplo creado para la demo de Krakethon.";
+const AVISO = "Equipo de ejemplo creado para la demo de RankedPass.";
 const lunAVie = (desde, hasta) => [0, 1, 2, 3, 4].map((dia) => ({ dia, desde, hasta }));
 
 const EQUIPOS = [

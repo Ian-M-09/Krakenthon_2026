@@ -17,7 +17,7 @@ export default function Navbar() {
     <header className="border-b border-border bg-surface">
       <nav className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
         <Link href="/" className="font-bold text-accent">
-          Krakethon
+          RankedPass
         </Link>
         <ul className="flex flex-wrap gap-4 text-sm">
           {LINKS.map((l) => (

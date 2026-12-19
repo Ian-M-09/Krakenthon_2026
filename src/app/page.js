@@ -10,8 +10,8 @@ export default function Home() {
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center gap-6 p-6 text-center">
       <h1 className="text-3xl font-bold sm:text-4xl">Tu identidad competitiva, verificada</h1>
       <p className="text-muted">
-        Stats reales de League of Legends sacadas de la API de Riot, que nadie puede editar. Para que
-        los equipos amateur y semi-pro de LATAM encuentren jugadores en los que pueden confiar.
+        Encontrá un equipo para competir en torneos de tus videojuegos favoritos.
+        Si ya tenés uno, buscá jugadores que compartan tus ganas de competir.
       </p>
       <Suspense fallback={<div className="h-10" />}>
         <Acciones />

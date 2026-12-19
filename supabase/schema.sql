@@ -1,5 +1,5 @@
 -- =====================================================================
--- KRANKETHON 2026 — Esquema inicial
+-- RankedPass — Esquema inicial
 -- Correr completo en Supabase → SQL Editor (proyecto vacío).
 -- Doc: docs/03-base-de-datos.md
 -- =====================================================================

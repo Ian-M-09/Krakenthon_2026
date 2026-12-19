@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Krakethon 2026 — Scouting verificado",
-  description: "Identidad competitiva verificada y scouting de jugadores de LoL",
+  title: "RankedPass — Scouting verificado",
+  description: "RankedPass conecta a jugadores y equipos de esports para descubrir talento y competir en torneos, desde las ligas amateur hasta el circuito profesional.",
 };
 
 export default function RootLayout({ children }) {
