@@ -1,5 +1,5 @@
 // Créditos + aviso legal. El disclaimer de Riot es obligatorio según sus políticas (docs/04-riot-api.md).
-const GITHUB_AUTOR = "https://github.com/Ian-M-09";
+const PORTFOLIO_AUTOR = "https://ian-m-09.github.io/";
 const ANIO = 2026; // fijo: con cacheComponents, new Date() en el layout obligaría a renderizarlo por request
 
 export default function Footer() {
@@ -8,7 +8,7 @@ export default function Footer() {
       <p>
         Desarrollado por{" "}
         <a
-          href={GITHUB_AUTOR}
+          href={PORTFOLIO_AUTOR}
           target="_blank"
           rel="noopener noreferrer"
           className="font-medium text-text underline-offset-2 hover:text-accent hover:underline"
